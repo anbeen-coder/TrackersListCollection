@@ -22,8 +22,6 @@ http://t.overflow.biz:6969/announce
 
 http://torrentsmd.com:8080/announce
 
-http://tr.highstar.shop:80/announce
-
 http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
@@ -48,10 +46,6 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
-http://tracker.waaa.moe:6969/announce
-
-http://tracker.xn--djrq4gl4hvoi.top:80/announce
-
 http://tracker.zhuqiy.dgj055.icu:80/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -59,8 +53,6 @@ http://tracker1.itzmx.com:8080/announce
 http://tracker2.dler.org:80/announce
 
 http://tracker3.itzmx.com:6961/announce
-
-http://www.all4nothin.net:80/announce.php
 
 http://www.wareztorrent.com:80/announce
 
@@ -80,13 +72,13 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.burnabyhighstar.com:443/announce
+
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
 
 https://tracker.7471.top:443/announce
-
-https://tracker.aburaya.live:443/announce
 
 https://tracker.augrains.com:443/announce
 
@@ -135,8 +127,6 @@ udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
-
-udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -222,6 +212,8 @@ udp://tracker.farted.net:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.fnix.net:6969/announce
+
 udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
@@ -250,7 +242,11 @@ udp://tracker.skynetcloud.site:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
+udp://tracker.startwork.cv:1337/announce
+
 udp://tracker.t-rb.org:6969/announce
+
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
@@ -275,6 +271,8 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 udp://v2.iperson.xyz:6969/announce
+
+udp://whybother.torrentonline.cc:42069/announce
 
 wss://tracker.openwebtorrent.com:443/announce
 
