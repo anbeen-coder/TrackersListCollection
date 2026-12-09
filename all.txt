@@ -16,8 +16,6 @@ http://open.tracker.cl:1337/announce
 
 http://opentracker.lain.moscow:6969/announce
 
-http://retracker01-msk-virt.corbina.net:80/announce
-
 http://static.nyap2p.com:8080/announce
 
 http://t.overflow.biz:6969/announce
@@ -74,6 +72,8 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -102,11 +102,7 @@ https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
-https://tracker.zhuqiy.com:443/announce
-
 https://tracker1.520.jp:443/announce
-
-https://tycho.sytes.net:443/announce
 
 udp://52.58.128.163:6969/announce
 
@@ -127,6 +123,8 @@ udp://archive.torrentonline.cc:42069/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
+
+udp://edgev.duckdns.org:6969/announce
 
 udp://evan.im:6969/announce
 
@@ -194,6 +192,8 @@ udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
 
+udp://tracker.23794.top:6969/announce
+
 udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
@@ -257,8 +257,6 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
