@@ -76,8 +76,6 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -85,6 +83,8 @@ https://track3r.site:443/announce
 https://tracker.7471.top:443/announce
 
 https://tracker.aburaya.live:443/announce
+
+https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
@@ -105,6 +105,8 @@ https://tracker.vectahosting.eu:443/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker1.520.jp:443/announce
+
+https://tycho.sytes.net:443/announce
 
 udp://52.58.128.163:6969/announce
 
@@ -135,8 +137,6 @@ udp://explodie.org:6969/announce
 udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
-
-udp://ipv6.govt.hu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
@@ -192,6 +192,8 @@ udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
 
+udp://tracker.23794.top:6969/announce
+
 udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
@@ -217,8 +219,6 @@ udp://tracker.farted.net:6969/announce
 udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
-
-udp://tracker.flatuslifir.is:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
