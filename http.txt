@@ -14,8 +14,6 @@ http://freepbx-saltocasa.ddns.net:19000/announce
 
 http://nyaa.tracker.wf:7777/announce
 
-http://open.tracker.cl:1337/announce
-
 http://opentracker.lain.moscow:6969/announce
 
 http://retracker01-msk-virt.corbina.net:80/announce
